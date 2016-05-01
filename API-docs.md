@@ -14,18 +14,7 @@
   </head>
   <body class="main ">
     <nav class="navbar navbar-fixed-top">
-  <div class="container-fluid navbar-dark">
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed btn-white-outline" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
-        <span class="sr-only">Toggle navigation</span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-      </button>
-      
-    </div>
-
-    
+  <div class="container-fluid navbar-dark">    
 
 <div class="row">
   <aside class="col-sm-3 hidden-xs chapter-list-container" id="sidebar-content"></aside>
