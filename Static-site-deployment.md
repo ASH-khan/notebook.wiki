@@ -1,6 +1,5 @@
 <html>
   <head>
-    <title>Deploying Static Sites - Workbook</title>
     <script src="https://use.typekit.net/raf1vki.js"></script>
     <script>try{Typekit.load({ async: true });}catch(e){}</script>
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
