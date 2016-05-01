@@ -12,17 +12,10 @@
     <script src='/javascripts/ace.js'></script>
     <script type="text/javascript" src='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js'></script>
   </head>
-   <article class="col-sm-offset-3 col-sm-9 col-xs-12">
-    <div class="page-header">
-      <h2>Knex</h2>
-    </div>
+  
 
    
-    <div class="tab-content">
-      <div class="tab-pane active markdown-text" id="tab-content">
-        
-          <p><img src="http://knexjs.org/docs/images/knex.png" style="background:white;border:none;width:100%;padding:30px;"/></p>
-<p>The &quot;batteries included&quot; SQL query builder.</p>
+    
 <hr>
 <h1 id="objectives">Objectives</h1>
 <ul>
