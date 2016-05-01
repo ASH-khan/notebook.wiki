@@ -248,20 +248,5 @@ $ python -m SimpleHTTPServer
   });
   ReactDOM.render(assessingQuestions, document.getElementById('assessing-questions'));
 </script>
-
-      </div>
-
-      <div class="tab-pane" id="tab-notes">
-        <div id="submit-note"></div>
-<script type='text/javascript'>
-  var Note = React.createFactory(ArticleNote);
-  var contents = "";
-  var note = new Note({
-    actionUrl: "/proxy?path=/api/v1/articles/2632/notes",
-    content: contents["contents"]
-  });
-  ReactDOM.render(note, document.getElementById("submit-note"));
-</script>
-
-  
+      </div>      
 </html>
