@@ -17,20 +17,7 @@
       <h2>Knex</h2>
     </div>
 
-    <ul class='nav nav-tabs'>
-      <li role="presentation" class="active"><a href="#tab-content" data-toggle="tab">Content</a></li>
-
-      
-      <li role="presentation"><a href="#tab-mastery" data-toggle="tab">Mastery</a></li>
-      
-
-      <li role="presentation"><a href="#tab-exercises" data-toggle="tab">Exercises</a></li>
-      <li role="presentation"><a href="#tab-questions" data-toggle="tab">Questions</a></li>
-      <li role="presentation"><a href="#tab-notes" data-toggle="tab">Notes</a></li>
-      
-      <li role="presentation"><a id="toggle-nav" href="#">Toggle Navbar</a></li>
-    </ul>
-
+   
     <div class="tab-content">
       <div class="tab-pane active markdown-text" id="tab-content">
         
