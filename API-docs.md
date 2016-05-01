@@ -22,10 +22,7 @@
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
       </button>
-      <a class="navbar-brand" href="/">
-        <span><img src="#" width="130px"></span>
-        <span class="logo-text">Workbook</span>
-      </a>
+      
     </div>
 
     
@@ -266,11 +263,5 @@ $ python -m SimpleHTTPServer
   ReactDOM.render(note, document.getElementById("submit-note"));
 </script>
 
-      </div>
-      
-    </div>
-  </article>
-</div>
-    </main>
-    </body>
+  
 </html>
