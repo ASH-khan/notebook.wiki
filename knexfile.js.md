@@ -1,5 +1,3 @@
-
-<!DOCTYPE html>
 <html>
   <head>
     <script src="https://use.typekit.net/raf1vki.js"></script>
