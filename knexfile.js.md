@@ -309,35 +309,6 @@ knex.[methodName]
       <div class="tab-pane" id="tab-questions">
         
 <br/><br/>
-<div id='assessing-questions'></div>
-<script type='text/javascript'>
-  var Assessment = React.createFactory(AssessingQuestions);
-  var assessingQuestions = new Assessment({
-    assessingQuestionsUrl: '/proxy?path=/api/v1/cohorts/67/assessing_questions',
-    successCriteria: [{"id":10368,"assessing_questions":[],"assessing_question_answers":{},"name":"Build CRUD apps in Express","score":"-","comments":""},{"id":10380,"assessing_questions":[],"assessing_question_answers":{},"name":"Access data using an ORM / Knex","score":"-","comments":""}],
-  });
-  ReactDOM.render(assessingQuestions, document.getElementById('assessing-questions'));
-</script>
 
-      </div>
-
-      <div class="tab-pane" id="tab-notes">
-        <div id="submit-note"></div>
-<script type='text/javascript'>
-  var Note = React.createFactory(ArticleNote);
-  var contents = "";
-  var note = new Note({
-    actionUrl: "/proxy?path=/api/v1/articles/2572/notes",
-    content: contents["contents"]
-  });
-  ReactDOM.render(note, document.getElementById("submit-note"));
-</script>
-
-      </div>
-      
-    </div>
-  </article>
-</div>
-    </main>
     </body>
 </html>
