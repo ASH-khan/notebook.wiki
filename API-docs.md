@@ -1,6 +1,5 @@
 <html>
   <head>
-    <title>APIs for the FrontEnd - Workbook</title>
     <script src="https://use.typekit.net/raf1vki.js"></script>
     <script>try{Typekit.load({ async: true });}catch(e){}</script>
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
@@ -29,29 +28,7 @@
       </a>
     </div>
 
-    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-      <ul class="nav navbar-nav navbar-right">
-        
-          <li class="dropdown">
-            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"><img src="//www.gravatar.com/avatar/b056cb4ee0b22f132b682935a3d13531" class="img-profile">
-              <div class="user-name">Ishtiaq Hussain <i class='fa fa-caret-down'></i></div>
-            </a>
-            <ul class="dropdown-menu">
-              
-                <li><a href='/cohorts/67/exercises'>Exercises</a></li>
-              
-              <li><a href="/auth/signout">Sign out</a></li>
-            </ul>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-</nav>
-
-
-    <main class="container-fluid main-content">
-      
+    
 
 <div class="row">
   <aside class="col-sm-3 hidden-xs chapter-list-container" id="sidebar-content"></aside>
