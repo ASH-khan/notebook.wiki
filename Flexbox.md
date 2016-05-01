@@ -24,7 +24,7 @@
         <span class="icon-bar"></span>
       </button>
       <a class="navbar-brand" href="/">
-        <span><img src="/images/galvanize-logo.svg" width="130px"></span>
+        <span><img src="#" width="130px"></span>
         <span class="logo-text">Workbook</span>
       </a>
     </div>
@@ -289,10 +289,5 @@
   </article>
 </div>
     </main>
-    <footer class="footer-site">
-      <div class="container-fluid">
-        &copy; 2015 Galvanize, Inc. All Rights Reserved
-      </div>
-    </footer>
-  </body>
+    </body>
 </html>
