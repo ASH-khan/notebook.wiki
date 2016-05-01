@@ -24,7 +24,6 @@
       </button>
       <a class="navbar-brand" href="/">
         <span><img src="#" width="130px"></span>
-        <span class="logo-text">Workbook</span>
       </a>
     </div>
 
