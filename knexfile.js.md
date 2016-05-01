@@ -263,52 +263,5 @@ knex.[methodName]
 });
 </code></pre>
 <hr>
-<h2 id="resources">Resources</h2>
-<ul>
-<li><p><a href="http://knexjs.org/">knex.js website and documentation</a></p>
-</li>
-<li><p><a href="http://michaelavila.com/knex-querylab/">knex query lab</a></p>
-</li>
-<li><p><a href="https://github.com/gSchool/sql-to-knex-assignment">SQL to knex exercise</a></p>
-</li>
-</ul>
 
-        
-      </div>
-
-      
-      <div class="tab-pane" id="tab-mastery">
-        
-<br/><br/>
-<div id='student-mastery'></div>
-<script type='text/javascript'>
-  var StudentMastery = React.createFactory(StudentMastery);
-  var studentMastery = new StudentMastery({
-    successCriteria: [{"id":10368,"assessing_questions":[],"assessing_question_answers":{},"name":"Build CRUD apps in Express","score":"-","comments":""},{"id":10380,"assessing_questions":[],"assessing_question_answers":{},"name":"Access data using an ORM / Knex","score":"-","comments":""}],
-  });
-  ReactDOM.render(studentMastery, document.getElementById('student-mastery'));
-</script>
-
-      </div>
-      
-
-      <div class="tab-pane" id="tab-exercises">
-        
-<br/><br/>
-<div id='exercises-tab-content'></div>
-<script type='text/javascript'>
-  var ArticleExercises = React.createFactory(ArticleExercises);
-  var articleExercises = new ArticleExercises({
-    exercisesUrl: '/proxy?path=/api/v1/cohorts/67/articles/' + 2572 + '/exercises'
-  });
-  ReactDOM.render(articleExercises, document.getElementById('exercises-tab-content'));
-</script>
-<br/><br/>
-
-      </div>
-      <div class="tab-pane" id="tab-questions">
-        
-<br/><br/>
-
-    </body>
 </html>
