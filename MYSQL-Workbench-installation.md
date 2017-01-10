@@ -1,14 +1,14 @@
 # MySQL Installation
-    Navigate to  http://dev.mysql.com/downloads/workbench/#downloads and download the appropriate version for your machine.
+Navigate to  http://dev.mysql.com/downloads/workbench/#downloads and download the appropriate version for your machine.
 
 # Conventions
-    We will be following a set of conventions to create our database. We don't have to follow these conventions, but we recommend our students to follow them for the following reasons:
+We will be following a set of conventions to create our database. We don't have to follow these conventions, but we recommend our students to follow them for the following reasons:
 
-    Developers can have a better understanding of your database if you are using a set of industry standards.
+Developers can have a better understanding of your database if you are using a set of industry standards.
 Developers can create software to automate a lot of the queries if some assumptions can be made. In later chapters, you will learn about Object Relational Mappers (ORM), which are programs that other developers use to make database queries easier by providing some handy functions. These functions will only work if we have followed conventions that ORM author expects, which are primarily based on set industry standards.
 
 # Guidelines
-    Down the line, you may find yourself working with a company that has set up their database conventions a little bit differently, but these are the guidelines that we feel are best for this course:
+Down the line, you may find yourself working with a company that has set up their database conventions a little bit differently, but these are the guidelines that we feel are best for this course:
 
 1. make the table name plural and ALL lowercase - make it plural (ex. users, leads, sites, clients, chapters, courses, modules)
 2. use "id" as the primary key - name it id (also make it auto-incremented).
