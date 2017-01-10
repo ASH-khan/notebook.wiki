@@ -25,3 +25,10 @@ SQL stands for Structured Query Language, which is a programming language design
 
 # Database and SQL
 We will use MAMP (or WAMP) along with MySQL Workbench to interact with our database. MAMP plays an important role by setting up two different servers -- the web server (called Apache) and the database server (running MySQL Server). These servers each run on their own port. For this chapter, we are interested in the database server. We first must figure out which port the DB server is listening to, and then we need to configure MySQL Workbench to connect to that port. Then, we can use MySQL workbench to send SQL commands to the DB server. We will walk you through the initial connection in the next tab.
+
+# Connecting to MySQL Server
+Here are simple steps on how we can get started with MySQL:
+
+1. Open MAMP, specify which port you want the Database Server to listen to, then start the server.
+2. Open up MySQL Workbench, create a new connection to the port we specified in the previous step.
+Note: for Windows users, newer versions of MySQL may require 'root' as the password.
